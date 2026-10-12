@@ -11,15 +11,15 @@ const starContainerStyle = {
   display: 'flex',
 };
 
-StarRating.PropTypes = {
-  maxRating: PropTypes.number,
-  color: PropTypes.string,
-  size: PropTypes.number,
-  messages: PropTypes.array,
-  defaultRating: PropTypes.number,
-  className: PropTypes.string,
-  onSetRating: PropTypes.func,
-};
+// StarRating.propTypes = {
+//   maxRating: PropTypes.number,
+//   color: PropTypes.string,
+//   size: PropTypes.number,
+//   messages: PropTypes.array,
+//   defaultRating: PropTypes.number,
+//   className: PropTypes.string,
+//   onSetRating: PropTypes.func,
+// };
 
 export default function StarRating({
   maxRating = 5,
@@ -67,6 +67,16 @@ export default function StarRating({
   );
 }
 
+StarRating.propTypes = {
+  maxRating: PropTypes.number,
+  color: PropTypes.string,
+  size: PropTypes.number,
+  messages: PropTypes.array,
+  defaultRating: PropTypes.number,
+  className: PropTypes.string,
+  onSetRating: PropTypes.func,
+};
+
 function Star({ onRate, full, onHoverIn, onHoverOut, color, size }) {
   const starStyle = {
     width: `${size}px`,
@@ -101,7 +111,7 @@ function Star({ onRate, full, onHoverIn, onHoverOut, color, size }) {
           <path
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeWidth="{2}"
+            strokeWidth={2}
             d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"
           />
         </svg>
@@ -109,18 +119,3 @@ function Star({ onRate, full, onHoverIn, onHoverOut, color, size }) {
     </span>
   );
 }
-
-// /*
-// SPACING SYSTEM (px)
-// 2 / 4 / 8 / 12 / 16 / 24 / 32 / 40 / 48 / 64 / 80 / 96 / 128
-
-// FONT SIZE SYSTEM (px)
-// 10 / 12 / 14 / 16 / 18 / 20 /  / 30 / 36 / 44 /52 / 62 / 74 / 86 / 98
-// */
-
-// /*
-// FULL STAR
-
-// EMPTY STAR
-
-// */

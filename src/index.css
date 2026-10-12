@@ -40,6 +40,8 @@ body {
   padding: 0 3.2rem;
   background-color: var(--color-primary);
   border-radius: 0.9rem;
+
+  overflow: visible;
 }
 
 .main {
@@ -79,6 +81,7 @@ body {
   display: flex;
   align-items: center;
   gap: 0.8rem;
+  color: white;
 }
 
 .logo span {

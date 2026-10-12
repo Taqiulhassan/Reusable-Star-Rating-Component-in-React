@@ -89,7 +89,7 @@
 //             {isOpen1 ? '–' : '+'}
 //           </button>
 //           {isOpen1 && (
-//             <ul className="list">
+//             <ul className="list list-movies">
 //               {movies?.map((movie) => (
 //                 <li key={movie.imdbID}>
 //                   <img src={movie.Poster} alt={`${movie.Title} poster`} />
